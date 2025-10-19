@@ -1,0 +1,29 @@
+[0m22:03:17.525793 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024130ACC880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024130E4A670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024131D6A040>]}
+
+
+============================== 22:03:17.528841 | 8681b1b8-3432-47a1-a942-41555753a998 ==============================
+[0m22:03:17.528841 [info ] [MainThread]: Running with dbt=1.10.13
+[0m22:03:17.529843 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'log_format': 'default', 'partial_parse': 'True', 'version_check': 'True', 'empty': 'None', 'log_cache_events': 'False', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\adimn\\.dbt', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'no_print': 'None', 'introspect': 'True', 'invocation_command': 'dbt init', 'printer_width': '80', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'quiet': 'False', 'use_colors': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'write_json': 'True', 'indirect_selection': 'eager'}
+[0m22:03:41.001088 [debug] [MainThread]: Starter project path: c:\users\adimn\appdata\local\programs\python\python39\lib\site-packages\dbt\include\starter_project
+[0m22:03:41.015624 [info ] [MainThread]: 
+Your new dbt project "custom_postgres" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:03:41.016626 [info ] [MainThread]: Setting up your profile.
+[0m22:05:22.891239 [info ] [MainThread]: Profile custom_postgres written to C:\Users\adimn\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:05:22.893266 [debug] [MainThread]: Command `dbt init` succeeded at 22:05:22.893266 after 125.43 seconds
+[0m22:05:22.893266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024130ACC880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024131EE2550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024131D6A940>]}
+[0m22:05:22.893266 [debug] [MainThread]: Flushing usage events
+[0m22:05:24.084646 [debug] [MainThread]: An error was encountered while trying to flush usage events
